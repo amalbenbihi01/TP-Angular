@@ -2,7 +2,7 @@
 
 Ce dépôt regroupe les travaux pratiques et projets d'apprentissage réalisés avec le framework **Angular** (version 21).
 
-Le dépôt est structuré en trois projets indépendants, chacun correspondant à une étape clé de l'apprentissage des concepts fondamentaux et modernes d'Angular.
+Le dépôt regroupe les séances et modules correspondant aux étapes clés de l'apprentissage des concepts fondamentaux et modernes d'Angular.
 
 ---
 
@@ -13,6 +13,7 @@ TP-Angular/
 ├── seance-1/          # Découverte d'Angular, composants standalone, Header & Footer
 ├── seance-2/          # Data Binding, listes & conditions, application "TaskFlow" (SSR)
 ├── seance-3/          # Réactivité moderne avec les Signals (signal, computed, update, set) (SSR)
+├── seance-4/          # Service @Injectable PanierService & composants template MaterialPro
 ├── .gitignore         # Fichier d'exclusion Git global
 └── README.md          # Documentation principale du dépôt
 ```
@@ -44,6 +45,13 @@ TP-Angular/
     * `update()` et `set()` : Mutations immutables et directes de l'état.
   * Interface de démonstration interactive (compteur réactif, double calculé).
   * Prise en charge du rendu côté serveur (**SSR**).
+
+### 🔹 Séance 4 : Services (`PanierService`) & Template MaterialPro
+* **Objectifs :**
+  * Création et injection d'un service Angular (`@Injectable({ providedIn: 'root' })`) avec `PanierService` (`ajouter`, `vider`).
+  * Intégration de composants dans le template **MaterialPro** (Angular Material & Tabler Icons) :
+    * `FullComponent` & `HeaderComponent` : mise en page principale (header, sidenav, footer).
+    * `StarterComponent` : catalogue de produits et gestion interactive du panier.
 
 ---
 
