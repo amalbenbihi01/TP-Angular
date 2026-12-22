@@ -1,0 +1,42 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.brand {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav a:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.nav a.active {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.container {
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+}

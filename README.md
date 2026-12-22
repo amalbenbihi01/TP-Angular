@@ -14,6 +14,7 @@ TP-Angular/
 ├── seance-2/          # Data Binding, listes & conditions, application "TaskFlow" (SSR)
 ├── seance-3/          # Réactivité moderne avec les Signals (signal, computed, update, set) (SSR)
 ├── seance-4/          # Service @Injectable PanierService & composants template MaterialPro
+├── seance-5/          # Formulaire avec Signals (signal(), model()) et routing (/formulaire)
 ├── .gitignore         # Fichier d'exclusion Git global
 └── README.md          # Documentation principale du dépôt
 ```
@@ -53,6 +54,13 @@ TP-Angular/
     * `FullComponent` & `HeaderComponent` : mise en page principale (header, sidenav, footer).
     * `StarterComponent` : catalogue de produits et gestion interactive du panier.
 
+### 🔹 Séance 5 : `tp-angular-seance-5`
+* **Objectifs :**
+  * Création d'un formulaire réactif (« Créer un profil ») avec le composant standalone `ContactForm`.
+  * Gestion d'état avec `signal('')` (email) et `model('')` (nom).
+  * Bindings Angular : `[value]`, `(input)` et `(submit)`.
+  * Mise en place du routage Angular (`/` vers `Home`, `/formulaire` vers `ContactForm`).
+
 ---
 
 ## 🛠️ Prérequis
@@ -74,6 +82,8 @@ Chaque séance est un projet Angular indépendant. Pour lancer l'un des projets 
    cd seance-2
    # ou
    cd seance-3
+   # ou
+   cd seance-5
    ```
 
 2. **Installez les dépendances :**

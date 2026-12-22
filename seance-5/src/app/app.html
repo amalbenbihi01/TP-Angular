@@ -1,0 +1,13 @@
+<header class="topbar">
+  <span class="brand">TP Angular — Séance 5</span>
+  <nav class="nav" aria-label="Navigation principale">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Accueil
+    </a>
+    <a routerLink="/formulaire" routerLinkActive="active">Formulaire</a>
+  </nav>
+</header>
+
+<main class="container">
+  <router-outlet />
+</main>
